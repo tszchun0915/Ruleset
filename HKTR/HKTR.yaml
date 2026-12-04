@@ -10,10 +10,12 @@
 # CHANGELOG:
 #   - 2026-11-09: DOMAIN-SUFFIX,funtown.hk；移除 198.18.0.0/24
 payload:
+#   - DOMAIN-SUFFIX,functional.events.data.microsoft.com
   - DOMAIN-SUFFIX,talesrunner.com.hk
   - DOMAIN-SUFFIX,funtown.com.hk
   - DOMAIN-SUFFIX,funtown.hk
   - DOMAIN-SUFFIX,runonline.hk
   - IP-CIDR,18.178.95.0/24,no-resolve
+  - IP-CIDR,13.115.152.0/24,no-resolve
   - IP-CIDR,210.242.202.0/24,no-resolve
   - PROCESS-NAME,xldr_TalesRunner_HK_loader_x64.exe

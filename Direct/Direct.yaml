@@ -535,3 +535,5 @@ payload:
   - DOMAIN-SUFFIX,efcc.org
   - DOMAIN-SUFFIX,zhuichaguoji.org
   - DOMAIN-SUFFIX,tuidang.org
+  - IP-CIDR,154.44.28.146/32,no-resolve
+  - IP-CIDR,64.90.26.161/32,no-resolve
